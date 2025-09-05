@@ -1,0 +1,8 @@
+D:\semana.3\ConsoleApp46\ConsoleApp46\bin\Debug\ConsoleApp46.exe.config
+D:\semana.3\ConsoleApp46\ConsoleApp46\bin\Debug\ConsoleApp46.exe
+D:\semana.3\ConsoleApp46\ConsoleApp46\bin\Debug\ConsoleApp46.pdb
+D:\semana.3\ConsoleApp46\ConsoleApp46\obj\Debug\ConsoleApp46.csproj.AssemblyReference.cache
+D:\semana.3\ConsoleApp46\ConsoleApp46\obj\Debug\ConsoleApp46.csproj.CoreCompileInputs.cache
+D:\semana.3\ConsoleApp46\ConsoleApp46\obj\Debug\ConsoleApp46.exe
+D:\semana.3\ConsoleApp46\ConsoleApp46\obj\Debug\ConsoleApp46.pdb
+D:\semana.3\ConsoleApp46\ConsoleApp46\obj\Debug\ConsoleApp46.exe.config
